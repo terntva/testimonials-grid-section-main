@@ -1,0 +1,151 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Barlow Semi Condensed", sans-serif;
+    font-size: 13px;
+    height: 100vh;
+    background-color: hsl(214, 17%, 92%);
+    margin: 20px;
+}
+
+.main-page {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    width: 80%;
+    max-width: 1200px;
+}
+
+.first-card,
+.second-card,
+.third-card,
+.fourth-card,
+.fifth-card {
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.background-img {
+    position: absolute;
+    right: 80px;
+    top: 0;
+    opacity: 0.5;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+}
+
+.card-img {
+    border-radius: 50px;
+    width: 32px;
+    border: 2px solid;
+    margin-right: 20px;
+}
+
+.name-status {
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+}
+
+.person-name {
+    font-weight: 500;
+}
+
+.status {
+    margin-bottom: 10px;
+}
+
+
+.card-name {
+    font-weight: 600;
+    margin-bottom: 15px;
+    margin-top: 10px;
+}
+
+.first-card {
+    grid-column: 1/ span 2;
+    grid-row: 1;
+    overflow: hidden;
+    position: relative;
+    background-color: hsl(263, 55%, 52%);
+    color: hsl(0, 0%, 81%);
+}
+
+.second-card {
+    grid-column: 3;
+    grid-row: 1;
+    background-color: hsl(217, 19%, 35%);
+    color: hsl(0, 0%, 81%);
+}
+
+.third-card {
+    grid-column: 1;
+    grid-row: 2;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(224, 10%, 45%);
+}
+
+.fourth-card {
+    grid-column: 2/ span 2;
+    grid-row: 2;
+    background-color: hsl(219, 29%, 14%);
+    color: hsl(0, 0%, 81%);
+}
+
+.fifth-card {
+    grid-column: 4;
+    grid-row: 1/ span 2;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(224, 10%, 45%);
+}
+
+.first-card .card-name {
+    color: hsl(260, 100%, 95%);
+}
+
+.second-card .card-name {
+    color: hsl(214, 17%, 92%);
+}
+
+.third-card .card-name,
+.fifth-card .card-name {
+    color: hsl(217, 19%, 35%);
+}
+
+@media(max-width:768px) {
+    body {
+        height: auto;
+        padding: 20px;
+    }
+
+    .main-page {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        width: 100%;
+    }
+
+    .first-card,
+    .second-card,
+    .third-card,
+    .fourth-card,
+    .fifth-card {
+        grid-row: auto;
+        grid-column: 1;
+    }
+
+    .first-card .background-img {
+        opacity: 0;
+    }
+}
